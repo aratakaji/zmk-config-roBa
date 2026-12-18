@@ -143,7 +143,7 @@
             bindings = <
 &trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3                      &trans       &trans      &trans        &trans         &kp MINUS
 &trans  &trans  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans      &trans  &kp SLASH    &kp EQUAL   &kp ASTERISK  &kp PLUS       &trans
-&trans  &trans  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp N0      &kp AT  &kp PERCENT  &kp PERIOD  &kp COLON     &kp SEMICOLON  &trans
+&trans  &trans  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp N0      &trans  &kp PERCENT  &kp PERIOD  &kp COLON     &kp SEMICOLON  &trans
 &trans  &trans  &trans        &trans        &trans        &trans      &trans  &trans                                                &trans
             >;
         };
@@ -152,7 +152,7 @@
             bindings = <
 &trans         &kp LC(LA(W))  &trans            &kp LA(LC(R))   &kp LC(LS(T))                             &trans                 &kp HASH           &kp GRAVE          &kp BACKSLASH     &kp TILDE
 &kp LC(B)      &kp PIPE       &kp AMPERSAND     &kp EXCL        &kp QUESTION          &trans      &trans  &kp CARET              &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE   &kp DOLLAR        &kp DELETE
-&kp LA(LC(Z))  &kp LESS_THAN  &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &trans      &trans  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &trans
+&kp LA(LC(Z))  &kp LESS_THAN  &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &trans      &kp AT  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &trans
 &trans         &trans         &trans            &trans          &trans                &trans      &trans  &trans                                                                         &trans
             >;
         };
