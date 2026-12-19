@@ -129,9 +129,9 @@
         default_layer {
             bindings = <
 &kp Q             &kp W         &kp E   &kp R           &kp T                                               &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A             &kp S         &kp D   &kp F           &kp G      &mkp MB1           &mkp MB2              &kp H        &kp J  &kp K      &kp L    &lt 4 BACKSPACE
+&kp A             &kp S         &kp D   &kp F           &kp G      &mkp MB1           &mkp MB2              &kp H        &kp J  &kp K      &kp L    &lt 4 MINUS
 &kp Z             &kp X         &kp C   &kp V           &kp B      &kp LANG2          &kp LANG1             &kp N        &kp M  &kp COMMA  &kp DOT  &kp UNDERSCORE
-&kp LEFT_COMMAND  &kp LEFT_ALT  &trans  &lt 4 CAPSLOCK  &lt 2 TAB  &mt LCTRL ESC      &mt LEFT_SHIFT SPACE  &lt 1 ENTER                             &trans
+&kp LEFT_COMMAND  &kp LEFT_ALT  &trans  &lt 5 CAPSLOCK  &lt 2 TAB  &mt LCTRL ESC      &mt LEFT_SHIFT SPACE  &lt 1 ENTER                             &trans
             >;
 
             // エンコーダ: マウスホイールスクロール（旧: &inc_dec_kp PAGE_DOWN PAGE_UP）
@@ -141,8 +141,8 @@
 
         Num {
             bindings = <
-&trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3                      &trans       &trans      &trans        &trans         &kp MINUS
-&trans  &trans  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans      &trans  &kp SLASH    &kp EQUAL   &kp ASTERISK  &kp PLUS       &trans
+&trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3                      &trans       &trans      &trans        &trans         &trans
+&trans  &trans  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans      &trans  &kp SLASH    &kp EQUAL   &kp ASTERISK  &kp PLUS       &kp MINUS
 &trans  &trans  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp N0      &trans  &kp PERCENT  &kp PERIOD  &kp COLON     &kp SEMICOLON  &trans
 &trans  &trans  &trans        &trans        &trans        &trans      &trans  &trans                                                &trans
             >;
@@ -150,10 +150,10 @@
 
         Mark {
             bindings = <
-&trans         &kp LC(LA(W))  &trans            &kp LA(LC(R))   &kp LC(LS(T))                             &trans                 &kp HASH           &kp GRAVE          &kp BACKSLASH     &kp TILDE
-&kp LC(B)      &kp PIPE       &kp AMPERSAND     &kp EXCL        &kp QUESTION          &trans      &trans  &kp CARET              &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE   &kp DOLLAR        &kp DELETE
-&kp LA(LC(Z))  &kp LESS_THAN  &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &trans      &kp AT  &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &trans
-&trans         &trans         &trans            &trans          &trans                &trans      &trans  &trans                                                                         &trans
+&trans         &kp LC(LA(W))  &trans            &kp LA(LC(R))   &kp LC(LS(T))                                    &trans                 &kp HASH           &kp GRAVE          &kp BACKSLASH     &trans
+&kp LC(B)      &kp PIPE       &kp AMPERSAND     &kp EXCL        &kp QUESTION          &trans      &trans         &kp CARET              &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE   &kp DOLLAR        &kp TILDE
+&kp LA(LC(Z))  &kp LESS_THAN  &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &trans      &kp AT         &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &trans
+&trans         &trans         &trans            &trans          &trans                &trans      &kp BACKSPACE  &trans                                                                         &trans
             >;
         };
 
@@ -168,21 +168,21 @@
             sensor-bindings = <&inc_dec_kp PAGE_UP PAGE_DOWN>;
         };
 
-        // ===== トラックボール・スクロール用レイヤー (index 5) =====
-        // このレイヤーがアクティブな間、トラックボールの移動がスクロールになる
-        // (&trackball の scroll-layers = <5> がこのレイヤーを指している)。
-        //
-        // 【使い方】呼び出しキーは未設定。好きなキーに後から割り当ててください。
-        //   例) 押している間だけスクロール:  &mo 5
-        //   例) タップ=元の文字 / ホールド=スクロール:  &lt 5 <KEY>
-        // 中身は全て &trans なので、スクロール中も下位レイヤーのキーがそのまま使えます。
+        layer_5 {
+            bindings = <
+&trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
+&trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans                          &trans
+            >;
+        };
 
         arrow {
             bindings = <
-&trans  &kp F10  &kp F1  &kp F2  &kp F3                      &trans    &trans    &trans  &trans     &trans
-&trans  &kp F11  &kp F4  &kp F5  &kp F6  &trans      &trans  &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans
-&trans  &kp F12  &kp F7  &kp F8  &kp F9  &trans      &trans  &trans    &trans    &trans  &trans     &trans
-&trans  &trans   &trans  &trans  &trans  &trans      &trans  &trans                                 &trans
+&trans  &kp F10  &kp F1  &kp F2  &kp F3                          &trans    &trans    &trans  &trans     &trans
+&trans  &kp F11  &kp F4  &kp F5  &kp F6  &trans      &trans      &kp LEFT  &kp DOWN  &kp UP  &kp RIGHT  &trans
+&trans  &kp F12  &kp F7  &kp F8  &kp F9  &trans      &trans      &trans    &trans    &trans  &trans     &trans
+&trans  &trans   &trans  &trans  &trans  &trans      &kp DELETE  &trans                                 &trans
             >;
         };
     };
