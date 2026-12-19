@@ -130,10 +130,10 @@
 
         default_layer {
             bindings = <
-&kp Q   &kp W   &kp E   &kp R           &kp T                                                       &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A   &kp S   &kp D   &kp F           &kp G      &mkp MB1                &mkp MB2                 &kp H        &kp J  &kp K      &kp L    &lt 4 MINUS
-&kp Z   &kp X   &kp C   &kp V           &kp B      &mt LEFT_ALT LANG2      &mt RIGHT_COMMAND LANG1  &kp N        &kp M  &kp COMMA  &kp DOT  &kp UNDERSCORE
-&trans  &trans  &trans  &lt 5 CAPSLOCK  &lt 2 TAB  &mt LEFT_SHIFT ESC      &mt LCTRL SPACE          &lt 1 ENTER                             &trans
+&kp Q   &kp W   &kp E   &kp R           &kp T                                                         &kp Y        &kp U  &kp I      &kp O    &kp P
+&kp A   &kp S   &kp D   &kp F           &kp G        &mkp MB1                &mkp MB2                 &kp H        &kp J  &kp K      &kp L    &lt 4 MINUS
+&kp Z   &kp X   &kp C   &kp V           &kp B        &mt LEFT_ALT LANG2      &mt RIGHT_COMMAND LANG1  &kp N        &kp M  &kp COMMA  &kp DOT  &kp UNDERSCORE
+&trans  &trans  &trans  &lt 5 CAPSLOCK  &lt 2 SPACE  &mt LEFT_SHIFT ESC      &mt LCTRL TAB            &lt 1 ENTER                             &trans
             >;
 
             // エンコーダ: マウスホイールスクロール（旧: &inc_dec_kp PAGE_DOWN PAGE_UP）
