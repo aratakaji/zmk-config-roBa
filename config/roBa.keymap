@@ -130,10 +130,10 @@
 
         default_layer {
             bindings = <
-&kp Q   &kp W   &kp E   &kp R                     &kp T                                                   &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A   &kp S   &kp D   &kp F                     &kp G        &trans                  &kp RIGHT_COMMAND  &kp H        &kp J  &kp K      &kp L    &lt_click 4 MB1
-&kp Z   &kp X   &kp C   &kp V                     &kp B        &lt 5 LANG2             &lt 3 LANG1        &kp N        &kp M  &kp COMMA  &kp DOT  &trans
-&trans  &trans  &trans  &mt (LEFT_ALT) LA(SPACE)  &lt 2 SPACE  &mt LEFT_SHIFT ESC      &mt LCTRL TAB      &lt 1 ENTER                             &trans
+&kp Q   &kp W   &kp E   &kp R                     &kp T                                                  &kp Y        &kp U  &kp I      &kp O    &kp P
+&kp A   &kp S   &kp D   &kp F                     &kp G        &trans                  &kp LEFT_COMMAND  &kp H        &kp J  &kp K      &kp L    &lt_click 4 MB1
+&kp Z   &kp X   &kp C   &kp V                     &kp B        &lt 5 LANG2             &lt 3 LANG1       &kp N        &kp M  &kp COMMA  &kp DOT  &trans
+&trans  &trans  &trans  &mt (LEFT_ALT) LA(SPACE)  &lt 2 SPACE  &mt LEFT_SHIFT ESC      &mt LCTRL TAB     &lt 1 ENTER                             &trans
             >;
 
             // エンコーダ: マウスホイールスクロール（旧: &inc_dec_kp PAGE_DOWN PAGE_UP）
@@ -161,10 +161,10 @@
 
         Device {
             bindings = <
-&kp LA(Q)  &kp LA(W)  &kp LC(NUMBER_1)  &kp LC(NUMBER_2)  &kp LC(NUMBER_3)                      &bt_mac                 &bt BT_SEL 1       &bt BT_SEL 2     &bt BT_SEL 3             &bt_win
-&kp LA(A)  &kp LA(S)  &kp LC(NUMBER_4)  &kp LC(NUMBER_5)  &kp LC(NUMBER_6)  &trans      &trans  &kp LC(LG(LEFT_ARROW))  &kp RG(LC(F))      &kp LG(TAB)      &kp LG(LC(RIGHT_ARROW))  &trans
-&kp LA(Z)  &kp LA(X)  &kp LC(NUMBER_7)  &kp LC(NUMBER_8)  &kp LC(NUMBER_9)  &trans      &gmail  &kp K_MUTE              &kp C_VOLUME_DOWN  &kp C_VOLUME_UP  &kp PRINTSCREEN          &trans
-&kp LG(E)  &kp LG(L)  &trans            &trans            &trans            &trans      &trans  &trans                                                                               &trans
+&kp LA(Q)  &kp LA(W)  &kp LC(NUMBER_1)  &kp LC(NUMBER_2)  &kp LC(NUMBER_3)                      &bt_mac             &bt BT_SEL 1       &bt BT_SEL 2        &bt BT_SEL 3         &bt_win
+&kp LA(A)  &kp LA(S)  &kp LC(NUMBER_4)  &kp LC(NUMBER_5)  &kp LC(NUMBER_6)  &trans      &trans  &kp LG(LEFT_ARROW)  &kp RG(UP_ARROW)   &kp LG(DOWN_ARROW)  &kp LG(RIGHT_ARROW)  &trans
+&kp LA(Z)  &kp LA(X)  &kp LC(NUMBER_7)  &kp LC(NUMBER_8)  &kp LC(NUMBER_9)  &trans      &gmail  &kp K_MUTE          &kp C_VOLUME_DOWN  &kp C_VOLUME_UP     &kp PRINTSCREEN      &trans
+&kp LG(E)  &kp LG(L)  &trans            &trans            &trans            &trans      &trans  &trans                                                                          &trans
             >;
 
             sensor-bindings = <&inc_dec_kp PAGE_UP PAGE_DOWN>;
