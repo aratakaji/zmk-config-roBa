@@ -124,7 +124,7 @@
 
         Mark {
             bindings = <
-&trans  &trans         &kp BACKSLASH     &kp UNDER       &trans                                           &trans                 &kp HASH           &kp GRAVE          &trans            &kp TILDE
+&trans  &trans         &kp HASH          &kp TILDE       &trans                                           &trans                 &kp UNDER          &kp GRAVE          &kp BACKSLASH     &trans
 &trans  &kp PIPE       &kp AMPERSAND     &kp EXCL        &kp QUESTION          &trans      &trans         &kp CARET              &kp DOUBLE_QUOTES  &kp SINGLE_QUOTE   &kp DOLLAR        &mkp MB2
 &trans  &kp LESS_THAN  &kp LEFT_BRACKET  &kp LEFT_BRACE  &kp LEFT_PARENTHESIS  &trans      &kp AT         &kp RIGHT_PARENTHESIS  &kp RIGHT_BRACE    &kp RIGHT_BRACKET  &kp GREATER_THAN  &trans
 &trans  &trans         &trans            &trans          &trans                &trans      &kp BACKSPACE  &trans                                                                         &trans
