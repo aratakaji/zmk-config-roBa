@@ -25,7 +25,8 @@
 };
 
 &trackball {
-    scroll-layers = <5>;
+    // レイヤー4(scroll)を押している間だけトラックボールがスクロールになる。
+    scroll-layers = <4>;
 
     // arrows {
     //     layers = <3>;
@@ -168,7 +169,7 @@
             sensor-bindings = <&inc_dec_kp PAGE_UP PAGE_DOWN>;
         };
 
-        layer_5 {
+        scroll {
             bindings = <
 &trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
