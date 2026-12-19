@@ -209,5 +209,18 @@
             quick-tap-ms = <0>;
             bindings = <&kp>, <&eisu_esc>;
         };
+
+        // 長押し = レイヤー(&mo) / タップ = マウスボタン(&mkp)
+        // &lt はタップ側にマウスボタンを置けないための代替。
+        // 使い方(keymap側): &lt_click 4 MB1  (レイヤー4押下中はトラックボールがスクロール)
+        lt_click: lt_click {
+            compatible = "zmk,behavior-hold-tap";
+            label = "LT_CLICK";
+            #binding-cells = <2>;
+            flavor = "balanced";
+            tapping-term-ms = <200>;
+            quick-tap-ms = <0>;
+            bindings = <&mo>, <&mkp>;
+        };
     };
 };
