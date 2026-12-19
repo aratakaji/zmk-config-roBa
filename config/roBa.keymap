@@ -130,10 +130,10 @@
 
         default_layer {
             bindings = <
-&kp Q   &kp W   &kp E   &kp R           &kp T                                                         &kp Y        &kp U  &kp I      &kp O    &kp P
-&kp A   &kp S   &kp D   &kp F           &kp G        &trans                  &trans                   &kp H        &kp J  &kp K      &kp L    &lt 4 MINUS
-&kp Z   &kp X   &kp C   &kp V           &kp B        &mt LEFT_ALT LANG2      &mt RIGHT_COMMAND LANG1  &kp N        &kp M  &kp COMMA  &kp DOT  &kp UNDERSCORE
-&trans  &trans  &trans  &lt 5 CAPSLOCK  &lt 2 SPACE  &mt LEFT_SHIFT ESC      &mt LCTRL TAB            &lt 1 ENTER                             &mkp MB1
+&kp Q   &kp W   &kp E   &kp R           &kp T                                                     &kp Y        &kp U  &kp I      &kp O    &kp P
+&kp A   &kp S   &kp D   &kp F           &kp G        &trans                  &kp RIGHT_COMMAND    &kp H        &kp J  &kp K      &kp L    &lt 4 MINUS
+&kp Z   &kp X   &kp C   &kp V           &kp B        &mt LEFT_ALT LANG2      &mt RIGHT_ALT LANG1  &kp N        &kp M  &kp COMMA  &kp DOT  &kp UNDERSCORE
+&trans  &trans  &trans  &lt 5 CAPSLOCK  &lt 2 SPACE  &mt LEFT_SHIFT ESC      &mt LCTRL TAB        &lt 1 ENTER                             &trans
             >;
 
             // エンコーダ: マウスホイールスクロール（旧: &inc_dec_kp PAGE_DOWN PAGE_UP）
@@ -143,10 +143,10 @@
 
         Num {
             bindings = <
-&trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3                      &trans       &trans      &trans        &trans         &trans
-&trans  &trans  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans      &trans  &kp SLASH    &kp EQUAL   &kp ASTERISK  &kp PLUS       &kp MINUS
-&trans  &trans  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp N0      &trans  &kp PERCENT  &kp PERIOD  &kp COLON     &kp SEMICOLON  &trans
-&trans  &trans  &trans        &trans        &trans        &trans      &trans  &trans                                                &trans
+&trans  &trans  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3                          &trans       &trans     &trans        &trans         &trans
+&trans  &trans  &kp NUMBER_4  &kp NUMBER_5  &kp NUMBER_6  &trans          &trans  &kp SLASH    &kp EQUAL  &kp ASTERISK  &kp PLUS       &trans
+&trans  &trans  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &trans          &trans  &kp PERCENT  &kp MINUS  &kp COLON     &kp SEMICOLON  &trans
+&trans  &trans  &trans        &trans        &kp N0        &kp PERIOD      &trans  &trans                                               &trans
             >;
         };
 
