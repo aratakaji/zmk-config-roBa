@@ -43,14 +43,7 @@
 };
 
 / {
-    combos {
-        compatible = "zmk,combos";
-
-        tmux_vmode {
-            bindings = <&tmux_vmode>;
-            key-positions = <39 26>;
-        };
-    };
+    combos { compatible = "zmk,combos"; };
 
     macros {
         // BTプロファイル切替と同時にレイアウトシフト(US/JIS)を切り替える。
@@ -76,27 +69,6 @@
             #binding-cells = <0>;
             bindings = <&kp A &kp R &kp A &kp T &kp A &kp K &kp A &kp J &kp I &kp N0 &kp N7 &kp AT &kp G &kp M &kp A &kp I &kp L &kp DOT &kp C &kp O &kp M>;
             label = "MAIL";
-        };
-
-        coment_out: coment_out {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&none &kp G &kp C &kp C>;
-            label = "COMENT_OUT";
-        };
-
-        tmux_vmode: tmux_vmode {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&kp LC(B) &kp V>;
-            label = "TMUX_VMODE";
-        };
-
-        ps: ps {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            bindings = <&none>;
-            label = "PS";
         };
 
         // hold-tap のタップ側で使うマクロ: ESC を送ってから LANG2(英数)へ切り替える。
