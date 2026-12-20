@@ -8,7 +8,7 @@ name: Fix keymap include order
 
 on:
   push:
-    branches: [main]
+    branches: [main, new-keymap]
     paths: ['config/roBa.keymap']
   workflow_dispatch:
 
@@ -61,4 +61,5 @@ jobs:
         if: steps.fix.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run build.yml --ref main
+          BRANCH: ${{ github.ref_name }}
+        run: gh workflow run build.yml --ref "$BRANCH"
